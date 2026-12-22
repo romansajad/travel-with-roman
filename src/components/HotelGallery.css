@@ -1,0 +1,138 @@
+
+.hotel-gallery {
+  width: 100%;
+  padding: 90px 7%;
+  background: #ffffff;
+}
+
+.hotel-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hotel-heading > p {
+  color: #d69e36;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.hotel-heading h2 {
+  color: #173d32;
+  font-size: clamp(28px, 4vw, 42px);
+  margin-bottom: 15px;
+}
+
+.hotel-heading span {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.hotel-card {
+  min-width: 0;
+  background: #fbfaf5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hotel-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.14);
+}
+
+.hotel-image {
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.hotel-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.hotel-card:hover .hotel-image img {
+  transform: scale(1.08);
+}
+
+.hotel-info {
+  padding: 22px;
+}
+
+.hotel-info h3 {
+  color: #173d32;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.hotel-info a {
+  display: inline-block;
+  color: #c28a25;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.hotel-info a:hover {
+  color: #173d32;
+  transform: translateX(5px);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .hotel-gallery {
+    padding: 60px 5%;
+  }
+
+  .hotel-heading {
+    margin-bottom: 30px;
+  }
+
+  .hotel-heading span {
+    font-size: 14px;
+  }
+
+  .hotel-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .hotel-image {
+    height: 230px;
+  }
+
+  .hotel-info {
+    padding: 18px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .hotel-card,
+  .hotel-image img,
+  .hotel-info a {
+    transition: none;
+  }
+}
