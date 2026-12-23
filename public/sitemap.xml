@@ -1,8 +1,31 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://travelwithroman.in/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+
+  <url>
+    <loc>https://travelwithroman.in/#destinations</loc>
+  </url>
+
+  <url>
+    <loc>https://travelwithroman.in/#packages</loc>
+  </url>
+
+  <url>
+    <loc>https://travelwithroman.in/#hotels</loc>
+  </url>
+
+  <url>
+    <loc>https://travelwithroman.in/#about</loc>
+  </url>
+
+  <url>
+    <loc>https://travelwithroman.in/#booking</loc>
+  </url>
+
 </urlset>
